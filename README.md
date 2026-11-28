@@ -67,7 +67,7 @@ js/loja3.js             loja de customização, raridades, xadrez, blackjack, ch
 
 ## 🚀 Como rodar
 
-O site já está no ar em **[rokhendev.github.io/monkamine](https://rokhendev.github.io/monkamine/)**. Para rodar localmente, abra o `index.html` no navegador; com `index.html?demo`, 1 dia vale 1 minuto, para ver entregas e eventos sem esperar.
+- Basta somente clicar **[aqui](https://rokhendev.github.io/monkamine/)**. Para acessar o projeto/site.
 
 ## ⚠️ Avisos
 

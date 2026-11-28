@@ -4,7 +4,7 @@
 
 **Sua loja online, mas do outro lado.** 🛍️
 
-### 🌐 [Acesse o site: rokhendev.github.io/monkamine](https://rokhendev.github.io/monkamine/)
+### 🌐 [Clique Aqui para Acessar!](https://rokhendev.github.io/monkamine/)
 
 Projeto de portfólio feito por [RokhenDEV](https://github.com/RokhenDEV) em HTML, CSS e JavaScript puros. Nenhuma compra é real, nenhum dado sai do navegador e não existe servidor: tudo roda e fica salvo só no seu próprio aparelho. 🔒
 

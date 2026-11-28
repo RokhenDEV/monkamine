@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monkamine | Sua loja online, sempre com você!</title>
+<link rel="icon" href="img/mascote.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="inicio">
+<div id="loader"><img src="img/logo.png" alt="Monkamine"><div class="spin"></div></div>
+<header class="top">
+  <a class="logo" href="#" aria-label="Monkamine"><img src="img/logo.png" alt="Monkamine"></a>
+  <div class="busca"><input id="busca" type="search" placeholder="Buscar produtos, marcas ou categorias" aria-label="Buscar" autocomplete="off"><button id="limpaBusca" class="chip" hidden>Limpar</button></div>
+  <div class="acoes">
+    <span id="relogio" class="relogio"></span>
+    <select id="tema" aria-label="Tema"></select>
+    <button id="btnPais" class="chip"></button>
+    <button id="btnDesejos" class="chip">♡ Desejos <b id="nDesejos">0</b></button>
+    <button id="btnJogos" class="chip">🎮 Jogos</button>
+    <button id="btnConta" class="chip">👤 Entrar</button>
+    <button id="btnCarrinho" class="chip">🛒<span class="cart-t"> Carrinho</span> <b id="carrinho">0</b></button>
+    <button id="btnMenu" class="chip" aria-label="Abrir menu">☰</button>
+  </div>
+</header>
+<section id="banner" class="banner" aria-live="polite"></section>
+<section class="vantagens"><div><span>🚚</span><b>Frete grátis</b><small>nos produtos do seu país</small></div><div><span>🛡️</span><b>Compra segura</b><small>12 meses de garantia</small></div><div><span>🎡</span><b>Roleta diária</b><small>cupons de 5% a 50%</small></div><div><span>💬</span><b>Suporte</b><small>ajuda quando precisar</small></div></section>
+<main>
+  <section id="secCats"><h2>Categorias</h2><div id="catTiles" class="cattiles"></div></section>
+  <section id="secOfertas" class="relampago">
+    <h2><img src="img/relampago.png" alt=""> Ofertas relâmpago <small id="contagem"></small></h2>
+    <div id="ofertas" class="grid fila"></div>
+  </section>
+  <section id="secTop"><h2>Mais vendidos</h2><div id="topv" class="grid fila"></div></section>
+  <section id="secNovos"><h2>Novos produtos</h2><div id="novos" class="grid fila"></div></section>
+  <section id="secCatalogo">
+    <h2 id="tituloCat">Catálogo</h2>
+    <div id="filtros" class="filtros"></div>
+    <div id="fbusca" class="fbusca"><label>Ordenar<select id="fOrd"><option value="rel">Relevância</option><option value="menor">Menor preço</option><option value="maior">Maior preço</option><option value="desc">Maior desconto</option><option value="az">Nome (A-Z)</option></select></label>
+      <label>Marca<select id="fMarca"><option value="">Todas</option></select></label>
+      <label>Preço<input id="fMax" type="number" min="0" inputmode="numeric" placeholder="até"></label>
+      <label class="chk"><input id="fOf" type="checkbox"> Só ofertas</label><button id="fLimpa" class="chip" type="button">Limpar filtros</button></div>
+    <div id="catalogo" class="grid"></div>
+    <div id="verMais" class="vermais"></div>
+  </section>
+</main>
+<footer>Monkamine, sua loja online, sempre com você! Frete grátis nos produtos do seu país.<br><small>Projeto de portfólio criado por RokhenDEV. Nenhuma compra é real. As marcas citadas pertencem aos seus donos.</small>
+  <div class="linksDev rodape">
+    <a class="chip" href="https://github.com/RokhenDEV" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg> GitHub</a>
+    <a class="chip" href="https://rokhendev.github.io/portfolio-rokhen/" target="_blank" rel="noopener"><img class="ico" src="img/rokhendev-logo.png" alt=""> Portfólio</a>
+  </div>
+</footer>
+<div id="cookies" class="cookies" hidden>
+  <p>Usamos cookies para lembrar suas preferências e melhorar sua experiência.</p>
+  <button class="pri" data-ck="sim">Aceitar todos</button><button class="chip" data-ck="nao">Recusar opcionais</button>
+</div>
+<div id="avisos" class="avisos" aria-live="polite"></div>
+<div id="modalPais" class="modal" hidden><div class="caixa"><img class="mini" src="img/mascote.png" alt=""><h2>Bem-vindo à Monkamine!</h2><p>O país define a moeda, os preços, o fuso horário e o prazo de entrega.</p><div id="listaPais"></div></div></div>
+<div id="modalCarrinho" class="modal" hidden><div class="caixa" id="cartCorpo"></div></div>
+<div id="modalCheckout" class="modal" hidden><div class="caixa" id="ckCorpo"></div></div>
+<div id="modalConta" class="modal" hidden><div class="caixa" id="contaCorpo"></div></div>
+<div id="modalJogos" class="modal" hidden><div class="caixa" id="jogosCorpo"></div></div>
+<div id="modalDesejos" class="modal" hidden><div class="caixa" id="desejosCorpo"></div></div>
+<div id="modalChegou" class="modal" hidden><div class="caixa" id="chegouCorpo"></div></div>
+<script src="js/countries.js"></script>
+<script src="js/products.js"></script>
+<script src="js/promos.js"></script>
+<script src="js/events.js"></script>
+<script src="js/app.js"></script>
+<script src="js/extras.js"></script>
+<script src="js/pagamentos.js"></script>
+<script src="js/nivel.js"></script>
+<script src="js/melhorias.js"></script>
+<script src="js/loja2.js"></script>
+<script src="js/loja3.js"></script>
+</body>
+</html>
